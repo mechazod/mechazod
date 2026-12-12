@@ -1,6 +1,4 @@
-### Hey everyone, I'm Mar Mejia
-
-Learning now AI one step at a time
+### Me
 
 - 🌱 Contact me at mejiamariano8.08@gmail.com, +639972507164
 - ⚡ [LinkedIn](https://www.linkedin.com/in/mar-mejia-b3b160a0/)
@@ -18,7 +16,3 @@ Learning now AI one step at a time
 
 
 <img src="https://parkspacer.com/rnga_cpush.gif" alt="CPUSH" height="500">
-
-### Learning Web3
-
-<img src="https://parkspacer.com/bip39_eth.gif" alt="CPUSH" width="750">
